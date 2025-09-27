@@ -1,0 +1,65 @@
+.hero-products {
+  background: linear-gradient(rgba(40, 167, 69, 0.8), rgba(40, 167, 69, 0.8)), url('https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1') no-repeat center center/cover;
+  color: white;
+  padding: 100px 0;
+}
+
+.hero-products h2 {
+  color: white;
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-products p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.product-list {
+  padding: 80px 0;
+}
+
+.product-list .image-grid {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.call-to-action {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 80px 0;
+}
+
+.call-to-action h2 {
+  color: white;
+  font-size: 2.8rem;
+}
+
+.call-to-action p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-products {
+    padding: 60px 0;
+  }
+  .hero-products h2 {
+    font-size: 2.5rem;
+  }
+  .hero-products p {
+    font-size: 1rem;
+  }
+  .product-list .image-grid {
+    grid-template-columns: 1fr;
+  }
+  .call-to-action {
+    padding: 60px 0;
+  }
+  .call-to-action h2 {
+    font-size: 2rem;
+  }
+}

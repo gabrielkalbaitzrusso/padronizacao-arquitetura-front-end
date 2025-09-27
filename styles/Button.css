@@ -1,0 +1,42 @@
+.common-button {
+  padding: 0.8em 1.5em;
+  border-radius: 5px;
+  font-size: 1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.common-button.primary {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+.common-button.primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+}
+
+.common-button.secondary {
+  background-color: var(--secondary-color);
+  color: white;
+  border-color: var(--secondary-color);
+}
+
+.common-button.secondary:hover {
+  background-color: #5a6268;
+  border-color: #5a6268;
+}
+
+.common-button.outline-primary {
+  background-color: transparent;
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.common-button.outline-primary:hover {
+  background-color: var(--primary-color);
+  color: white;
+}
